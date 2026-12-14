@@ -2,14 +2,13 @@
 import subprocess
 import shutil
 
-ALLOWED_COMMANDS = {ALLOWED_COMMANDS = {
+ALLOWED_COMMANDS ={
     "cpu": ["lscpu"],
     "memory": ["free", "-h"],
     "storage": ["lsblk", "-o", "NAME,SIZE,TYPE,MODEL,TRAN"],
     "gpu": ["lspci"],
     "usb": ["lsusb"],
     "memory_details": ["sudo", "dmidecode", "--type", "memory"],
-}
 }
 
 def execute_tool(tool_name):
